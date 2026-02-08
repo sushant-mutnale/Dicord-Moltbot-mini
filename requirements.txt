@@ -1,0 +1,56 @@
+# =============================================================================
+# MoltBot Discord Assistant - Python Dependencies
+# =============================================================================
+# Install with: pip install -r requirements.txt
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Core Dependencies
+# -----------------------------------------------------------------------------
+
+# Discord.py - The Discord API wrapper
+discord.py>=2.3.0
+
+# OpenAI - For LLM API (works with OpenRouter too)
+openai>=1.0.0
+
+# Local Embeddings & Vector Search (FREE, no API needed!)
+sentence-transformers>=2.2.0  # Local embedding models
+faiss-cpu>=1.7.0              # Fast similarity search
+
+# -----------------------------------------------------------------------------
+# AI/LLM
+# -----------------------------------------------------------------------------
+openai>=1.12.0              # OpenAI API for embeddings and chat completions
+tiktoken>=0.5.0             # Token counting for context management
+
+# -----------------------------------------------------------------------------
+# Vector Store / RAG
+# -----------------------------------------------------------------------------
+numpy>=1.24.0               # Numerical operations for embeddings
+# Note: We use a simple file-based vector store for transparency.
+# For production, consider: chromadb, pinecone-client, or faiss-cpu
+
+# -----------------------------------------------------------------------------
+# Scheduling
+# -----------------------------------------------------------------------------
+apscheduler>=3.10.0         # Advanced scheduler for reminders and cron jobs
+
+# -----------------------------------------------------------------------------
+# External Integrations (MCP Servers)
+# -----------------------------------------------------------------------------
+PyGithub>=2.1.0             # GitHub API for issue creation
+notion-client>=2.2.0        # Notion API for page creation
+
+# -----------------------------------------------------------------------------
+# Utilities
+# -----------------------------------------------------------------------------
+python-dotenv>=1.0.0        # Environment variable loading from .env
+aiohttp>=3.9.0              # Async HTTP client for API calls
+aiofiles>=23.2.0            # Async file operations
+
+# -----------------------------------------------------------------------------
+# Development / Testing
+# -----------------------------------------------------------------------------
+pytest>=7.4.0               # Testing framework
+pytest-asyncio>=0.21.0      # Async test support
